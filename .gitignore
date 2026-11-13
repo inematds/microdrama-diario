@@ -1,0 +1,17 @@
+**/.claude/settings.local.json
+**/.codex-logs/
+**/.kling/
+**/.dub/
+**/video/**/montagem/
+**/video/**/*-dub.log
+exemplos/*/video/**/*.mp4
+exemplos/*/video/**/*.wav
+exemplos/*/vozes/*.wav
+serie-modelo/vozes/
+*.codex.log
+exemplos/*/*.log
+**/video/**/*.log
+**/fichas.log
+**/cenas.log
+longrun/
+__pycache__/

@@ -1,0 +1,88 @@
+{
+ "titulo": "Episódio 1",
+ "creditos_estimados": 405,
+ "teto_creditos": 486,
+ "passos": [
+  {
+   "id": "cena-01",
+   "modelo": "kling-video-v3_0",
+   "imagem": "storyboard/ep01/cena-01.png",
+   "prompt": "VISUAL: novela brasileira moderna, luz natural neutra, cores fiéis sem tom amarelado, grão de filme fino, profundidade de campo rasa, pele real (não plástica). Um plano contínuo, sem cortes.\nELENCO: Débora, e mais ninguém.\nONDE: hall (ficha), Débora perto da portaria.\nAÇÃO: Débora estende a caixinha vazia e fala alto, indignada.\nFALA: DÉBORA: \"Chama a polícia. O entregador roubou o relógio.\" — dita em português do Brasil, exatamente assim.\nCÂMERA: aproximação rápida até plano médio fechado.\nSOM: eco do hall e a voz, sem música.",
+   "duracao": 5,
+   "resolucao": "720p",
+   "som": true
+  },
+  {
+   "id": "cena-02",
+   "modelo": "kling-video-v3_0",
+   "imagem": "storyboard/ep01/cena-02.png",
+   "prompt": "VISUAL: novela brasileira moderna, luz natural neutra, cores fiéis sem tom amarelado, grão de filme fino, profundidade de campo rasa, pele real (não plástica). Um plano contínuo, sem cortes.\nELENCO: Rafael, Dona Célia, e mais ninguém.\nONDE: hall (ficha), perto da porta de vidro.\nAÇÃO: Rafael pega as sacolas e sorri para Dona Célia.\nFALA: RAFAEL: \"Deixa que eu levo, Dona Célia.\" — dita em português do Brasil, exatamente assim.\nCÂMERA: câmera parada, leve aproximação.\nSOM: som ambiente do hall e a voz, sem música.",
+   "duracao": 5,
+   "resolucao": "720p",
+   "som": true
+  },
+  {
+   "id": "cena-03",
+   "modelo": "kling-video-v3_0",
+   "imagem": "storyboard/ep01/cena-03.png",
+   "prompt": "VISUAL: novela brasileira moderna, luz natural neutra, cores fiéis sem tom amarelado, grão de filme fino, profundidade de campo rasa, pele real (não plástica). Um plano contínuo, sem cortes.\nELENCO: Débora, e mais ninguém.\nONDE: hall (ficha), perto do elevador.\nAÇÃO: Débora olha para os lados e guarda o relógio no bolso do blazer, com um meio sorriso.\nFALA: nenhuma\nCÂMERA: câmera parada, foco nas mãos e no bolso.\nSOM: silêncio do hall, sem música.",
+   "duracao": 5,
+   "resolucao": "720p",
+   "som": true
+  },
+  {
+   "id": "cena-04",
+   "modelo": "kling-video-v3_0",
+   "imagem": "storyboard/ep01/cena-04.png",
+   "prompt": "VISUAL: novela brasileira moderna, luz natural neutra, cores fiéis sem tom amarelado, grão de filme fino, profundidade de campo rasa, pele real (não plástica). Um plano contínuo, sem cortes.\nELENCO: Rafael, e mais ninguém.\nONDE: hall (ficha).\nAÇÃO: Rafael abre as mãos e responde com calma.\nFALA: RAFAEL: \"Eu entreguei a caixa lacrada, senhora.\" — dita em português do Brasil, exatamente assim.\nCÂMERA: close lento.\nSOM: som ambiente baixo e a voz, sem música.",
+   "duracao": 5,
+   "resolucao": "720p",
+   "som": true
+  },
+  {
+   "id": "cena-05",
+   "modelo": "kling-video-v3_0",
+   "imagem": "storyboard/ep01/cena-05.png",
+   "prompt": "VISUAL: novela brasileira moderna, luz natural neutra, cores fiéis sem tom amarelado, grão de filme fino, profundidade de campo rasa, pele real (não plástica). Um plano contínuo, sem cortes.\nELENCO: Débora, e mais ninguém.\nONDE: hall (ficha).\nAÇÃO: Débora aponta o dedo e fala com desprezo.\nFALA: DÉBORA: \"Gente como você eu conheço de longe.\" — dita em português do Brasil, exatamente assim.\nCÂMERA: câmera parada.\nSOM: som ambiente e a voz, sem música.",
+   "duracao": 5,
+   "resolucao": "720p",
+   "som": true
+  },
+  {
+   "id": "cena-06",
+   "modelo": "kling-video-v3_0",
+   "imagem": "storyboard/ep01/cena-06.png",
+   "prompt": "VISUAL: novela brasileira moderna, luz natural neutra, cores fiéis sem tom amarelado, grão de filme fino, profundidade de campo rasa, pele real (não plástica). Um plano contínuo, sem cortes.\nELENCO: Débora, e mais ninguém.\nONDE: hall (ficha).\nAÇÃO: Débora fala ao celular sem tirar os olhos de alguém fora do quadro.\nFALA: DÉBORA: \"Quero esse aplicativo banido do prédio. Hoje.\" — dita em português do Brasil, exatamente assim.\nCÂMERA: leve aproximação.\nSOM: som ambiente e a voz, sem música.",
+   "duracao": 5,
+   "resolucao": "720p",
+   "som": true
+  },
+  {
+   "id": "cena-07",
+   "modelo": "kling-video-v3_0",
+   "imagem": "storyboard/ep01/cena-07.png",
+   "prompt": "VISUAL: novela brasileira moderna, luz natural neutra, cores fiéis sem tom amarelado, grão de filme fino, profundidade de campo rasa, pele real (não plástica). Um plano contínuo, sem cortes.\nELENCO: Rafael, e mais ninguém.\nONDE: hall (ficha).\nAÇÃO: Rafael lê algo no celular e o canto da boca sobe num quase sorriso.\nFALA: nenhuma\nCÂMERA: close fixo.\nSOM: uma vibração de celular, som ambiente, sem música.",
+   "duracao": 5,
+   "resolucao": "720p",
+   "som": true
+  },
+  {
+   "id": "cena-08",
+   "modelo": "kling-video-v3_0",
+   "imagem": "storyboard/ep01/cena-08.png",
+   "prompt": "VISUAL: novela brasileira moderna, luz natural neutra, cores fiéis sem tom amarelado, grão de filme fino, profundidade de campo rasa, pele real (não plástica). Um plano contínuo, sem cortes.\nELENCO: Rafael, e mais ninguém.\nONDE: hall (ficha).\nAÇÃO: Rafael ajeita a jaqueta e fala devagar, olhando firme.\nFALA: RAFAEL: \"Banir? Esse aplicativo é meu.\" — dita em português do Brasil, exatamente assim.\nCÂMERA: aproximação lenta.\nSOM: som ambiente e a voz, sem música.",
+   "duracao": 5,
+   "resolucao": "720p",
+   "som": true
+  },
+  {
+   "id": "cena-09",
+   "modelo": "kling-video-v3_0",
+   "imagem": "storyboard/ep01/cena-09.png",
+   "prompt": "VISUAL: novela brasileira moderna, luz natural neutra, cores fiéis sem tom amarelado, grão de filme fino, profundidade de campo rasa, pele real (não plástica). Um plano contínuo, sem cortes.\nELENCO: Débora (só de costas), e mais ninguém.\nONDE: hall (ficha), entre a portaria e o elevador, câmera de segurança no teto.\nAÇÃO: o relógio cai do bolso de Débora e bate no mármore; ela segue andando sem perceber.\nFALA: nenhuma\nCÂMERA: câmera parada no alto, como uma câmera de segurança.\nSOM: o tilintar do relógio no mármore, passos, sem música.",
+   "duracao": 5,
+   "resolucao": "720p",
+   "som": true
+  }
+ ]
+}

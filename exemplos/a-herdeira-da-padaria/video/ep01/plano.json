@@ -1,0 +1,106 @@
+{
+ "titulo": "Episódio 1",
+ "creditos_estimados": 531,
+ "teto_creditos": 637,
+ "passos": [
+  {
+   "id": "cena-01",
+   "modelo": "kling-video-v3_0",
+   "imagem": "storyboard/ep01/cena-01.png",
+   "prompt": "VISUAL: novela brasileira moderna, luz natural neutra, cores fiéis sem tom amarelado, grão de filme fino, profundidade de campo rasa, pele real (não plástica). Um plano contínuo, sem cortes.\nELENCO: Vanessa, Lúcia (só ao fundo, fora de foco), e mais ninguém.\nONDE: padaria (ficha), Vanessa atrás do caixa, Lúcia ao fundo.\nAÇÃO: Vanessa fecha a gaveta vazia do caixa com força e olha firme para a frente.\nFALA: VANESSA: \"Faltam quinhentos reais. E eu sei quem pegou.\" — dita em português do Brasil, exatamente assim.\nCÂMERA: aproximação lenta no rosto de Vanessa.\nSOM: o estalo da gaveta, som ambiente da padaria e a voz, sem música.",
+   "duracao": 5,
+   "resolucao": "720p",
+   "som": true
+  },
+  {
+   "id": "cena-02",
+   "modelo": "kling-video-v3_0",
+   "imagem": "storyboard/ep01/cena-02.png",
+   "prompt": "VISUAL: novela brasileira moderna, luz natural neutra, cores fiéis sem tom amarelado, grão de filme fino, profundidade de campo rasa, pele real (não plástica). Um plano contínuo, sem cortes.\nELENCO: Lúcia, Seu Jorge, e mais ninguém.\nONDE: calcada (ficha), Lúcia na porta, Seu Jorge na calçada.\nAÇÃO: Lúcia entrega o pão embrulhado a Seu Jorge, sorrindo.\nFALA: LÚCIA: \"Pode levar, Seu Jorge. Hoje é por minha conta.\" — dita em português do Brasil, exatamente assim.\nCÂMERA: câmera parada, leve aproximação.\nSOM: som da rua de manhã e a voz, sem música.",
+   "duracao": 5,
+   "resolucao": "720p",
+   "som": true
+  },
+  {
+   "id": "cena-03",
+   "modelo": "kling-video-v3_0",
+   "imagem": "storyboard/ep01/cena-03.png",
+   "prompt": "VISUAL: novela brasileira moderna, luz natural neutra, cores fiéis sem tom amarelado, grão de filme fino, profundidade de campo rasa, pele real (não plástica). Um plano contínuo, sem cortes.\nELENCO: Vanessa, e mais ninguém.\nONDE: padaria (ficha), fundos, gancho de parede com a bolsa-lucia (ficha).\nAÇÃO: Vanessa olha para trás, enfia o maço de notas dentro da bolsa verde e fecha o zíper.\nFALA: nenhuma\nCÂMERA: câmera parada, foco na mão e na bolsa.\nSOM: zíper, som abafado da padaria, sem música.",
+   "duracao": 5,
+   "resolucao": "720p",
+   "som": true
+  },
+  {
+   "id": "cena-04",
+   "modelo": "kling-video-v3_0",
+   "imagem": "storyboard/ep01/cena-04.png",
+   "prompt": "VISUAL: novela brasileira moderna, luz natural neutra, cores fiéis sem tom amarelado, grão de filme fino, profundidade de campo rasa, pele real (não plástica). Um plano contínuo, sem cortes.\nELENCO: Vanessa, e mais ninguém.\nONDE: padaria (ficha), Vanessa ao lado do balcão de vidro, bolsa-lucia (ficha) sobre o balcão.\nAÇÃO: Vanessa aponta a bolsa e fala em tom de ordem.\nFALA: VANESSA: \"Abre essa bolsa. Agora.\" — dita em português do Brasil, exatamente assim.\nCÂMERA: câmera parada, rosto de Vanessa em primeiro plano.\nSOM: som ambiente da padaria e a voz, sem música.",
+   "duracao": 5,
+   "resolucao": "720p",
+   "som": true
+  },
+  {
+   "id": "cena-05",
+   "modelo": "kling-video-v3_0",
+   "imagem": "storyboard/ep01/cena-05.png",
+   "prompt": "VISUAL: novela brasileira moderna, luz natural neutra, cores fiéis sem tom amarelado, grão de filme fino, profundidade de campo rasa, pele real (não plástica). Um plano contínuo, sem cortes.\nELENCO: Lúcia, e mais ninguém.\nONDE: padaria (ficha), Lúcia diante do balcão.\nAÇÃO: Lúcia aperta a bolsa contra o peito, as mãos tremem, e ela fala com a voz embargada.\nFALA: LÚCIA: \"Eu nunca peguei nada de ninguém.\" — dita em português do Brasil, exatamente assim.\nCÂMERA: close fixo no rosto.\nSOM: som ambiente baixo e a voz, sem música.",
+   "duracao": 5,
+   "resolucao": "720p",
+   "som": true
+  },
+  {
+   "id": "cena-06",
+   "modelo": "kling-video-v3_0",
+   "imagem": "storyboard/ep01/cena-06.png",
+   "prompt": "VISUAL: novela brasileira moderna, luz natural neutra, cores fiéis sem tom amarelado, grão de filme fino, profundidade de campo rasa, pele real (não plástica). Um plano contínuo, sem cortes.\nELENCO: Vanessa, e mais ninguém.\nONDE: padaria (ficha), Vanessa diante do balcão.\nAÇÃO: Vanessa balança o maço de notas devagar e fala com ironia.\nFALA: VANESSA: \"Então me explica isso aqui.\" — dita em português do Brasil, exatamente assim.\nCÂMERA: leve aproximação.\nSOM: som ambiente da padaria e a voz, sem música.",
+   "duracao": 5,
+   "resolucao": "720p",
+   "som": true
+  },
+  {
+   "id": "cena-07",
+   "modelo": "kling-video-v3_0",
+   "imagem": "storyboard/ep01/cena-07.png",
+   "prompt": "VISUAL: novela brasileira moderna, luz natural neutra, cores fiéis sem tom amarelado, grão de filme fino, profundidade de campo rasa, pele real (não plástica). Um plano contínuo, sem cortes.\nELENCO: Vanessa, e mais ninguém.\nONDE: padaria (ficha), Vanessa no salão, a porta de vidro ao fundo.\nAÇÃO: Vanessa aponta a porta e fala, fria, sem levantar a voz.\nFALA: VANESSA: \"Tá demitida. Some da minha padaria.\" — dita em português do Brasil, exatamente assim.\nCÂMERA: câmera parada.\nSOM: som ambiente e a voz, sem música.",
+   "duracao": 6,
+   "resolucao": "720p",
+   "som": true
+  },
+  {
+   "id": "cena-08",
+   "modelo": "kling-video-v3_0",
+   "imagem": "storyboard/ep01/cena-08.png",
+   "prompt": "VISUAL: novela brasileira moderna, luz natural neutra, cores fiéis sem tom amarelado, grão de filme fino, profundidade de campo rasa, pele real (não plástica). Um plano contínuo, sem cortes.\nELENCO: Lúcia, e mais ninguém.\nONDE: calcada (ficha), Lúcia diante da fachada.\nAÇÃO: Lúcia enxuga uma lágrima, atende o celular e franze a testa, surpresa.\nFALA: LÚCIA: \"Cartório? Comigo?\" — dita em português do Brasil, exatamente assim.\nCÂMERA: aproximação lenta.\nSOM: som da rua e a voz, sem música.",
+   "duracao": 5,
+   "resolucao": "720p",
+   "som": true
+  },
+  {
+   "id": "cena-09",
+   "modelo": "kling-video-v3_0",
+   "imagem": "storyboard/ep01/cena-09.png",
+   "prompt": "VISUAL: novela brasileira moderna, luz natural neutra, cores fiéis sem tom amarelado, grão de filme fino, profundidade de campo rasa, pele real (não plástica). Um plano contínuo, sem cortes.\nELENCO: Lúcia, e mais ninguém.\nONDE: calcada (ficha).\nAÇÃO: Lúcia baixa a mão da boca e lê em voz alta, sem acreditar.\nFALA: LÚCIA: \"Herdeira única... da Padaria Bela Vista?\" — dita em português do Brasil, exatamente assim.\nCÂMERA: aproximação lenta no rosto.\nSOM: som da rua baixo e a voz, sem música.",
+   "duracao": 6,
+   "resolucao": "720p",
+   "som": true
+  },
+  {
+   "id": "cena-10",
+   "modelo": "kling-video-v3_0",
+   "imagem": "storyboard/ep01/cena-10.png",
+   "prompt": "VISUAL: novela brasileira moderna, luz natural neutra, cores fiéis sem tom amarelado, grão de filme fino, profundidade de campo rasa, pele real (não plástica). Um plano contínuo, sem cortes.\nELENCO: Lúcia, e mais ninguém.\nONDE: padaria (ficha), Lúcia logo depois da porta de vidro.\nAÇÃO: Lúcia para, levanta o molho de chaves e fala com calma e firmeza.\nFALA: LÚCIA: \"Vanessa. A gente precisa conversar.\" — dita em português do Brasil, exatamente assim.\nCÂMERA: câmera recuando devagar à frente dela.\nSOM: sino da porta, som ambiente e a voz, sem música.",
+   "duracao": 6,
+   "resolucao": "720p",
+   "som": true
+  },
+  {
+   "id": "cena-11",
+   "modelo": "kling-video-v3_0",
+   "imagem": "storyboard/ep01/cena-11.png",
+   "prompt": "VISUAL: novela brasileira moderna, luz natural neutra, cores fiéis sem tom amarelado, grão de filme fino, profundidade de campo rasa, pele real (não plástica). Um plano contínuo, sem cortes.\nELENCO: Vanessa, e mais ninguém.\nONDE: padaria (ficha), fundos.\nAÇÃO: Vanessa sussurra ao celular, olhando de lado.\nFALA: VANESSA: \"Ela achou o testamento. Começa o plano B.\" — dita em português do Brasil, exatamente assim.\nCÂMERA: aproximação lenta até o close.\nSOM: silêncio tenso, a voz sussurrada, sem música.",
+   "duracao": 6,
+   "resolucao": "720p",
+   "som": true
+  }
+ ]
+}
