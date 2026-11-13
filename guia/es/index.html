@@ -1,0 +1,372 @@
+<!DOCTYPE html>
+
+<html lang="es">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<title>microdrama-diario — Tu telenovela de 60 segundos, un episodio al día</title>
+<meta content="Las telenovelas cortas verticales son lo que más engancha en Reels, TikTok y Shorts, pero filmarlas requiere elenco, cámara y días de trabajo. Con la micronovela diaria, escribes la idea en una línea y Claude Code arma el episodio con diálogos en tu idioma." name="description"/>
+<link href="https://inematds.github.io/microdrama-diario/guia/" hreflang="pt-BR" rel="alternate"/><link href="https://inematds.github.io/microdrama-diario/guia/en/" hreflang="en" rel="alternate"/><link href="https://inematds.github.io/microdrama-diario/guia/es/" hreflang="es" rel="alternate"/>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;800&amp;family=Inter:wght@400;500;600&amp;family=JetBrains+Mono:wght@400;600&amp;display=swap" rel="stylesheet"/>
+<style>
+  :root{
+    --bg:#0c0c10; --bg2:#14141b; --card:#16161e; --line:#272730;
+    --txt:#e9e9ee; --mut:#9a9aa6; --amb:#E2A23B; --amb2:#f0c070; --sky:#38bdf8; --pro:#cbd5e1;
+    color-scheme:dark;
+  }
+  body.light{
+    --bg:#f6f7f9; --bg2:#eceef2; --card:#ffffff; --line:#e1e3ea;
+    --txt:#1a1a22; --mut:#5b5b68; --amb:#b9791d; --amb2:#a16207; --sky:#0369a1; --pro:#b45309;
+    color-scheme:light;
+  }
+  body.light .hero .glow{opacity:.5}
+  body.light pre{background:#0e0e14;color:#d6d6e0}
+  body.light pre .c{color:#8a8a98}
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{margin:0;background:var(--bg);color:var(--txt);font:16px/1.65 Inter,system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+  h1,h2,h3{font-family:Sora,sans-serif;line-height:1.15;margin:0}
+  a{color:var(--amb);text-decoration:none}
+  code,pre{font-family:"JetBrains Mono",monospace}
+  .wrap{max-width:1160px;margin:0 auto;padding:0 22px}
+  .mut{color:var(--mut)} .amb{color:var(--amb)}
+  .chip{display:inline-block;font-size:.72rem;letter-spacing:.14em;text-transform:uppercase;color:var(--amb);font-weight:600;font-family:Sora}
+  nav{position:sticky;top:0;z-index:30;backdrop-filter:blur(12px);background:rgba(12,12,16,.78);border-bottom:1px solid var(--line)}
+  nav .wrap{display:flex;align-items:center;gap:22px;height:60px}
+  nav .brand{display:flex;align-items:center;gap:8px;font-family:Sora;font-weight:800;letter-spacing:-.02em;color:var(--amb);white-space:nowrap}
+  nav .brand .emoji{font-size:1.25rem}
+  nav .sep{color:var(--mut);opacity:.45}
+  nav .inema{color:var(--sky);font-weight:600;font-size:.88rem;font-family:Sora}
+  nav .inema:hover{filter:brightness(1.15)}
+  nav .pro{color:var(--pro);font-weight:600;font-size:.88rem;font-family:Sora}
+  nav .pro:hover{filter:brightness(1.15)}
+  nav .clubpro{display:inline-flex;align-items:center;gap:6px}
+  nav .links{margin-left:auto;display:flex;align-items:center;gap:20px;font-size:.92rem}
+  nav .links a.sec{color:var(--mut);white-space:nowrap} nav .links a.sec:hover{color:var(--txt)}
+  .lang{display:inline-flex;gap:2px;font-family:Sora;font-size:.78rem}
+  .lang a{color:var(--mut);padding:.2em .45em;border-radius:6px} .lang a.on{color:var(--amb);background:rgba(226,162,59,.12)}
+  .tgl{background:var(--bg2);border:1px solid var(--line);color:var(--txt);width:38px;height:38px;border-radius:10px;cursor:pointer;display:inline-flex;align-items:center;justify-content:center;font-size:1.05rem}
+  .tgl:hover{border-color:var(--amb)}
+  .btn{display:inline-block;background:var(--amb);color:#1a1206;font-weight:600;padding:.6em 1.05em;border-radius:10px;font-family:Sora}
+  .btn.ghost{background:transparent;color:var(--txt);border:1px solid var(--line)}
+  @media(max-width:1300px){nav .links{gap:14px;font-size:.86rem}}
+  @media(max-width:1180px){nav .links a.sec[href="#dia"]{display:none}}
+  @media(max-width:1080px){nav .links a.sec[href="#regras"],nav .links a.sec[href="#custo"]{display:none}}
+  @media(max-width:900px){nav .links a.sec{display:none}}
+  @media(max-width:520px){nav .wrap{gap:8px;padding:8px 14px;height:auto;flex-wrap:wrap} nav .links{gap:8px;margin-left:0;width:100%;justify-content:space-between} nav .btn{padding:.45em .7em;font-size:.82rem} .tgl{width:34px;height:34px}}
+  .hero{position:relative;overflow:hidden;border-bottom:1px solid var(--line)}
+  .hero .glow{position:absolute;inset:-40% -20% auto auto;width:70%;height:600px;background:radial-gradient(closest-side,rgba(226,162,59,.22),transparent 70%);pointer-events:none}
+  .hero .wrap{display:grid;grid-template-columns:1.1fr .9fr;gap:40px;align-items:center;padding:74px 22px}
+  .hero h1{font-size:clamp(2.2rem,5vw,3.5rem);font-weight:800;letter-spacing:-.025em}
+  .hero p.lead{font-size:1.18rem;color:var(--mut);margin:1.1em 0 1.6em;max-width:38ch}
+  .hero .cta{display:flex;gap:12px;flex-wrap:wrap}
+  .hero figure{margin:0;border-radius:16px;overflow:hidden;border:1px solid var(--line);box-shadow:0 30px 80px -30px #000}
+  .hero figure img{width:100%;height:auto;display:block}
+  .resumo{padding:38px 0 34px;border-bottom:1px solid var(--line)}
+  .resumo p{font-size:1.12rem;line-height:1.7;max-width:74ch;margin:.55em 0 0}
+  @media(max-width:780px){.hero .wrap{grid-template-columns:1fr;padding:48px 22px}}
+  section{padding:62px 0;border-bottom:1px solid var(--line)}
+  section h2{font-size:clamp(1.5rem,3.4vw,2.1rem);font-weight:800;letter-spacing:-.02em}
+  section .sub{color:var(--mut);margin:.6em 0 2em;max-width:62ch}
+  .grid{display:grid;gap:16px}
+  .g3{grid-template-columns:repeat(3,1fr)} .g4{grid-template-columns:repeat(4,1fr)} .g2{grid-template-columns:repeat(2,1fr)}
+  @media(max-width:820px){.g3,.g4{grid-template-columns:1fr 1fr}}
+  @media(max-width:540px){.g2,.g3,.g4{grid-template-columns:1fr}}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px;min-width:0}
+  .card h3{font-size:1.05rem;margin-bottom:.4em}
+  .card p{color:var(--mut);font-size:.92rem;margin:0}
+  .flow{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-top:10px}
+  .flow span{background:var(--bg2);border:1px solid var(--line);border-radius:999px;padding:.45em .9em;font-size:.85rem;font-family:Sora;font-weight:600}
+  .flow .arr{color:var(--amb);border:none;background:none;padding:0 .1em}
+  pre{background:#0a0a0e;border:1px solid var(--line);border-radius:12px;padding:16px 18px;overflow:auto;font-size:.86rem;line-height:1.6;color:#d6d6e0}
+  pre .c{color:#8b8b99} pre .k{color:var(--amb2)} pre .s{color:#9ece6a}
+  @media(max-width:600px){pre{white-space:pre-wrap;overflow-wrap:anywhere} table.n code{overflow-wrap:normal;word-break:break-word}}
+  .step{display:grid;grid-template-columns:46px minmax(0,1fr);gap:16px;margin-bottom:26px}
+  .step>div{min-width:0}
+  p code,li code,td code{overflow-wrap:anywhere}
+  .step .b{width:46px;height:46px;border-radius:12px;background:var(--amb);color:#1a1206;font-family:Sora;font-weight:800;font-size:1.25rem;display:flex;align-items:center;justify-content:center}
+  .step h3{font-size:1.12rem;margin-bottom:.3em}
+  .step p{color:var(--mut);margin:.2em 0 .7em}
+  .phase{display:flex;gap:14px;padding:16px 0;border-bottom:1px solid var(--line)}
+  .phase:last-child{border:none}
+  .phase .tag{flex:0 0 92px;font-family:Sora;font-weight:800;color:var(--amb)}
+  .phase .d strong{display:block;margin-bottom:.2em}
+  .phase .d span{color:var(--mut);font-size:.92rem}
+  footer{padding:46px 0;text-align:center;color:var(--mut);font-size:.9rem}
+  .pill{display:inline-block;border:1px solid var(--line);border-radius:999px;padding:.3em .8em;font-size:.78rem;color:var(--mut);margin:0 4px}
+  table.n{width:100%;border-collapse:collapse;font-size:.92rem;margin-top:10px}
+  table.n th,table.n td{border-bottom:1px solid var(--line);padding:8px 10px;text-align:left;vertical-align:top}
+  table.n th{color:var(--amb);font-family:Sora}
+  .techhead{background:var(--bg2);border-top:3px solid var(--amb);padding:58px 0 8px}
+  .techhead h2{font-family:Sora;margin:.3em 0 0}
+  .techzone{background:var(--bg2)}
+  .nota-big{font:800 2.2rem Sora,sans-serif;color:var(--amb);display:block;margin-bottom:.1em}
+  .radar{margin-top:22px;background:var(--card);border:1px solid var(--line);border-left:4px solid var(--amb);border-radius:12px;padding:16px 20px;color:var(--mut)}
+  .radar b{color:var(--txt)}
+  /* episódios */
+  .eps{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:26px}
+  @media(max-width:720px){.eps{grid-template-columns:1fr}}
+  .ep{background:var(--card);border:1px solid var(--line);border-radius:16px;overflow:hidden}
+  .ep video{display:block;width:100%;max-height:720px;aspect-ratio:9/16;background:#000}
+  .ep .t{padding:16px 18px}
+  .ep .t h3{font-size:1.1rem;margin-bottom:.3em}
+  .ep .t p{color:var(--mut);font-size:.92rem;margin:0 0 .5em}
+  .fichas{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin-top:16px}
+  @media(max-width:620px){.fichas{grid-template-columns:1fr}}
+  .fichas figure{margin:0;border-radius:12px;overflow:hidden;border:1px solid var(--line);background:var(--card)}
+  .fichas img{width:100%;height:auto;display:block}
+  .fichas figcaption{padding:8px 10px;font-size:.8rem;color:var(--mut)}
+  .regra{display:grid;grid-template-columns:46px minmax(0,1fr);gap:14px;padding:14px 0;border-bottom:1px solid var(--line)}
+  .regra:last-child{border:none}
+  .regra .b{width:46px;height:46px;border-radius:50%;border:2px solid var(--amb);color:var(--amb);font:800 1.2rem Sora;display:flex;align-items:center;justify-content:center}
+  .regra h3{font-size:1.05rem;margin-bottom:.2em}
+  .regra p{color:var(--mut);margin:0;font-size:.94rem}
+</style>
+</head>
+<body>
+<nav><div class="wrap">
+<a class="brand" href="#top"><span class="emoji">🎬</span> microdrama-diario</a>
+<span class="sep">|</span>
+<span class="clubpro">
+<a class="inema" href="https://inema.club" rel="noopener" target="_blank">INEMA.CLUB</a>
+<span class="sep">-</span>
+<a class="pro" href="https://inema.pro" rel="noopener" target="_blank">PRO</a>
+</span>
+<div class="links">
+<a class="sec" href="#video">Video</a>
+<a class="sec" href="#episodios">Episodios</a>
+<a class="sec" href="#regras">5 reglas</a>
+<a class="sec" href="#dia">El día</a>
+<a class="sec" href="#custo">Costo</a>
+<a class="sec" href="#tecnico">Kit (técnico)</a>
+<span class="lang"><a href="../">PT</a><a href="../en/">EN</a><a class="on" href="../es/">ES</a></span>
+<button aria-label="Alternar el tema" class="tgl" id="themeToggle" title="Alternar el tema">🌙</button>
+<a class="btn" href="https://github.com/inematds/microdrama-diario" rel="noopener" target="_blank">GitHub</a>
+</div>
+</div></nav>
+<header class="hero" id="top">
+<div class="glow"></div>
+<div class="wrap">
+<div>
+<span class="chip">microdrama-diario · kit gratis · Claude Code</span>
+<h1>Tu telenovela de 60 segundos, <span class="amb">un episodio al día</span></h1>
+<p class="lead">Las telenovelas cortas verticales son lo que más engancha en Reels, TikTok y Shorts. Quieres publicar una todos los días, pero no tienes elenco, cámara ni días para filmar. Además, la IA por sí sola cambia el rostro del personaje, habla en inglés y gasta créditos de más. Con la <strong>micronovela diaria</strong>, escribes la idea en una línea y obtienes un episodio vertical de 1 minuto, con diálogos doblados en el idioma que elijas (los ejemplos están en portugués).</p>
+<div class="cta">
+<a class="btn" href="#episodios">Ver los episodios</a>
+<a class="btn ghost" href="https://github.com/inematds/microdrama-diario" rel="noopener" target="_blank">Ver en GitHub</a>
+</div>
+</div>
+<figure><img alt="Telenovela diaria: escena de telenovela vertical con celular, claqueta y luz dorada" src="../assets/banner-es.jpg"/></figure>
+</div>
+</header>
+<section class="resumo" id="resumo"><div class="wrap">
+<span class="chip">En resumen</span>
+<p>Quieres publicar novelas cortas todos los días, pero no tienes actores, cámara ni tiempo para filmar. <strong>microdrama-diario</strong> es un kit gratis para Claude Code (el asistente de programación de Anthropic que trabaja en una carpeta de tu computadora): describes la serie en una línea y este escribe los episodios, revisados con 5 reglas de historia. Codex (el asistente de ChatGPT que también dibuja) crea el storyboard, la página con un cuadro por escena, y Kling (un generador de video con IA) anima los cuadros, solo después de que apruebes el precio. Los diálogos se doblan en el idioma que elijas (los ejemplos están en portugués), con la voz de cada personaje sincronizada con el movimiento de los labios. Necesitas las suscripciones de Claude, ChatGPT y Kling, y saber abrir la terminal de tu computadora.</p>
+<p>El kit, los prompts y los ejemplos están en portugués; las líneas pueden estar en el idioma que elijas en el briefing.</p>
+<figure style="margin:22px 0 0;border-radius:16px;overflow:hidden;border:1px solid var(--line);box-shadow:0 30px 80px -30px #000"><img alt="Micronovela diaria: idea en una línea, guion con 5 reglas, fichas de personajes, storyboard, video en Kling y diálogos doblados en tu idioma" loading="lazy" src="../assets/banner-grade-es.jpg" style="width:100%;display:block"/></figure>
+</div></section>
+<section id="video"><div class="wrap">
+<span class="chip">Video</span>
+<h2>Entiéndelo en <span class="amb">3 minutos</span></h2>
+<!-- VIDEO: entra o explicavideo do projeto quando publicado -->
+<p class="sub">El video explicativo de este kit está en producción y aparecerá aquí en cuanto se publique. Mientras tanto, mira los dos episodios de abajo.</p>
+</div></section>
+<section id="episodios"><div class="wrap">
+<span class="chip">Hecho con el kit</span>
+<h2>Dos episodios, <span class="amb">desde cero</span></h2>
+<p class="sub">Dos series creadas con el kit tal como viene. Cada una partió de una frase. No se filmó ninguna escena: Codex creó los rostros y los lugares, Kling generó el movimiento y los diálogos se volvieron a grabar en portugués.</p>
+<div class="eps">
+<div class="ep">
+<video controls playsinline preload="none" poster="../assets/ep-padaria.jpg" src="../assets/ep-padaria.mp4"></video>
+<div class="t"><h3>A Herdeira da Padaria (La heredera de la panadería) — Ep. 1</h3>
+<p><b>La idea en una línea:</b> una pastelera es acusada de robar la caja por la nueva gerente, pero ese mismo día descubre que heredó toda la panadería.</p>
+<p>11 escenas · 62 s · 531 créditos de Kling</p></div>
+</div>
+<div class="ep">
+<video controls playsinline preload="none" poster="../assets/ep-entregador.jpg" src="../assets/ep-entregador.mp4"></video>
+<div class="t"><h3>O Entregador é o Dono (El repartidor es el dueño) — Ep. 1</h3>
+<p><b>La idea en una línea:</b> la administradora de un edificio de lujo acusa a un repartidor de robar un reloj, pero él es el fundador de la aplicación que ella quiere prohibir.</p>
+<p>9 escenas · 48 s · 405 créditos de Kling</p></div>
+</div>
+</div>
+<h3 style="margin:38px 0 4px;font-family:Sora">El secreto para mantener el mismo rostro en cada escena: las fichas</h3>
+<p class="mut" style="margin:0;font-size:.94rem">Antes de cualquier video, Codex dibuja una ficha de cada personaje (de frente, de perfil y de espaldas) y de cada lugar. Cada cuadro del storyboard parte de esas fichas; por eso Lúcia es la misma de principio a fin.</p>
+<div class="fichas">
+<figure><img alt="Ficha de Lúcia, la pastelera" loading="lazy" src="../assets/ficha-lucia.jpg"/><figcaption>Lúcia, la pastelera</figcaption></figure>
+<figure><img alt="Ficha de Vanessa, la nueva gerente" loading="lazy" src="../assets/ficha-vanessa.jpg"/><figcaption>Vanessa, la nueva gerente</figcaption></figure>
+<figure><img alt="Ficha de Rafael, el repartidor" loading="lazy" src="../assets/ficha-rafael.jpg"/><figcaption>Rafael, el repartidor</figcaption></figure>
+<figure><img alt="Ficha de Débora, la administradora del edificio" loading="lazy" src="../assets/ficha-debora.jpg"/><figcaption>Débora, la administradora del edificio</figcaption></figure>
+</div>
+</div></section>
+<section id="regras"><div class="wrap">
+<span class="chip">Por qué engancha</span>
+<h2>Las <span class="amb">5 reglas</span> de la historia</h2>
+<p class="sub">Cada guion pasa por esta revisión antes de convertirse en imagen. Si una regla falla, Claude corrige solo ese fragmento. Los ejemplos son del episodio de la panadería.</p>
+<div class="regra"><div class="b">1</div><div><h3>Empieza con una pregunta</h3><p>Abre con un momento que haga preguntarse «¿por qué?». El episodio empieza con la gerente golpeando el cajón vacío: «Faltan quinientos reales. Y sé quién los tomó» («Faltan quinientos reales. Y sé quién se los llevó»).</p></div></div>
+<div class="regra"><div class="b">2</div><div><h3>Haz que nos importe</h3><p>La protagonista hace algo bueno y recibe maltrato por ello. Lúcia le da un pan gratis a Seu Jorge antes de que la acusen.</p></div></div>
+<div class="regra"><div class="b">3</div><div><h3>El público sabe más</h3><p>Muestra un secreto que la protagonista no ve. Nosotros vemos a la gerente meter el dinero en el bolso de Lúcia; ella no lo ve.</p></div></div>
+<div class="regra"><div class="b">4</div><div><h3>Cada giro cambia algo</h3><p>Conecta las escenas con «pero» o «entonces», nunca con «y luego». La despiden, <i>pero</i> llama la notaría; hereda la panadería, <i>entonces</i> vuelve con las llaves.</p></div></div>
+<div class="regra"><div class="b">5</div><div><h3>Resuelve y vuelve a abrir</h3><p>Entrega la victoria y abre una pregunta mayor. Lúcia se convierte en dueña de la panadería, pero la gerente ya sabía del testamento: «Empieza el plan B» («Comienza el plan B»).</p></div></div>
+</div></section>
+<section id="dia"><div class="wrap">
+<span class="chip">El día a día</span>
+<h2>Solo haces una pausa <span class="amb">dos veces</span></h2>
+<p class="sub">Una vez que la serie está montada (unos 30 minutos, una sola vez), cada episodio nuevo empieza con una frase en Claude Code: «faz o episódio dois» («haz el episodio dos»). Recuerda lo que pasó antes porque anota la historia en un cuaderno de la serie.</p>
+<div class="flow">
+<span>"faz o episódio dois"</span><span class="arr">→</span>
+<span>guion revisado</span><span class="arr">→</span>
+<span>storyboard (un cuadro por escena)</span><span class="arr">→</span>
+<span>⏸ revisas las imágenes</span><span class="arr">→</span>
+<span>⏸ apruebas el precio</span><span class="arr">→</span>
+<span>video en Kling</span><span class="arr">→</span>
+<span>diálogos doblados en tu idioma (los ejemplos están en portugués)</span><span class="arr">→</span>
+<span>episodio listo</span>
+</div>
+<div class="grid g2" style="margin-top:26px">
+<div class="card"><h3>⏸ Pausa 1: el storyboard</h3><p>Revisas una página con todos los cuadros del episodio. ¿El rostro está mal, la mano se ve extraña, hay demasiadas personas en la escena? La imagen se vuelve a generar gratis. Equivocarse aquí no cuesta nada; equivocarse en el video cuesta créditos.</p></div>
+<div class="card"><h3>⏸ Pausa 2: el precio</h3><p>Claude muestra cuántos clips, cuántos segundos y cuántos créditos. Nada se envía a Kling antes de que des el visto bueno en el chat. Puedes pedir una prueba de 2 escenas antes.</p></div>
+</div>
+<div class="radar"><b>Por qué volver a grabar los diálogos:</b> Kling genera el video con sonido, pero en nuestras pruebas la voz en portugués salió en inglés en la mayoría de las escenas. Por eso el kit vuelve a grabar cada diálogo con la voz del personaje y lo sincroniza con el movimiento de los labios.</div>
+</div></section>
+<section id="custo"><div class="wrap">
+<span class="chip">Cuánto cuesta</span>
+<h2>Lo que cuesta son <span class="amb">los videos</span></h2>
+<p class="sub">Medido en los dos ejemplos, el 13/11/2026.</p>
+<div class="grid g3">
+<div class="card"><span class="nota-big">0 extra</span><h3>en las imágenes</h3><p>Las fichas y el storyboard se crean con Codex, dentro de tu plan de ChatGPT. Fueron 8 fichas y 11 cuadros sin fallos; cada imagen tomó de 1 a 2,5 minutos.</p></div>
+<div class="card"><span class="nota-big">9</span><h3>créditos por segundo de video</h3><p>Los créditos son la moneda de la suscripción de Kling: cada plan incluye cierta cantidad al mes. Kling 3.0, 720p, con sonido. Un episodio de 60 segundos cuesta cerca de 540 créditos. Los dos ejemplos gastaron 531 y 405.</p></div>
+<div class="card"><span class="nota-big">0 extra</span><h3>en la voz</h3><p>El doblaje se ejecuta en tu computadora, con el modelo de voz abierto Chatterbox. Funciona sin tarjeta gráfica, solo que más lento.</p></div>
+</div>
+<p class="mut" style="margin-top:16px">¿Quieres hacer el tuyo? <a href="#guia">Mira cómo usarlo ↓</a></p>
+</div></section>
+<div class="techhead" id="tecnico"><div class="wrap">
+<span class="chip">Parte técnica</span>
+<h2>El kit: <span class="amb">para quienes quieren hacer su propia serie</span></h2>
+<p class="sub">A partir de aquí viene la parte técnica: instalar, crear la serie y ejecutar las herramientas. <strong>No necesitas</strong> esta parte para entender lo anterior.</p>
+</div></div>
+<div class="techzone">
+<section id="oque"><div class="wrap">
+<span class="chip">Qué es</span>
+<h2>Prompts, una skill <span class="amb">y cinco herramientas</span></h2>
+<div class="grid g3">
+<div class="card"><h3>prompts/ (P1–P7)</h3><p>Los prompts para pegar en Claude Code, en orden: empezar la serie, temporada y guion, 5 reglas, aspecto visual y fichas, la skill, el día a día y el modelo de escena.</p></div>
+<div class="card"><h3>serie-modelo/</h3><p>Una carpeta de serie lista para copiar: la skill <code>episodio</code> (el «faz o episódio N»), las reglas de la historia, las plantillas y las herramientas.</p></div>
+<div class="card"><h3>checklists/</h3><p>Revisar el storyboard, las 5 reglas de calidad y qué mirar antes de publicar (incluida la etiqueta de IA).</p></div>
+</div>
+<table class="n" style="margin-top:22px">
+<tr><th>Herramienta</th><th>Qué hace</th></tr>
+<tr><td><code>figuras.py</code></td><td>le pide a Codex las fichas (rostro, cuerpo, lugar, objeto) y los cuadros iniciales de cada escena</td></tr>
+<tr><td><code>episodio.py quadro</code></td><td>arma la página para revisar el storyboard (<code>storyboard/epNN/quadro.html</code>)</td></tr>
+<tr><td><code>episodio.py plano</code></td><td>una escena = un clip de imagen a video; calcula segundos y créditos</td></tr>
+<tr><td><code>kling.py</code></td><td>con <code>--seco</code> solo muestra el plan y el precio; con <code>--aprovado="…"</code> genera en Kling de 2 en 2 y registra el saldo antes y después; sin ninguno de los dos, se niega y recuerda la regla del dinero</td></tr>
+<tr><td><code>episodio.py dublar</code> + <code>dublar_cena.py</code></td><td>encuentra dónde se mueven los labios, genera el diálogo con la voz del personaje y lo sincroniza con ese tiempo</td></tr>
+<tr><td><code>episodio.py montar</code></td><td>episodio final 1080×1920: nombre en pantalla en la primera aparición, subtítulo corto sobre los botones de la app, texto en pantalla, último cuadro en blanco y negro con «continua…»</td></tr>
+</table>
+</div></section>
+<section id="pre"><div class="wrap">
+<span class="chip">Requisitos previos</span>
+<h2>Qué necesitas</h2>
+<div class="grid g3">
+<div class="card"><h3>Claude Code</h3><p>Con un plan de pago de Claude. Ahí pegas los prompts y dices «faz o episódio um» («haz el episodio uno»). Necesitas <a href="https://nodejs.org" rel="noopener" target="_blank">Node.js</a> (versión LTS).</p><pre><span class="k">npm i -g @anthropic-ai/claude-code</span>
+<span class="k">claude --version</span></pre></div>
+<div class="card"><h3>Codex CLI</h3><p>Con la sesión iniciada en tu cuenta de ChatGPT. Crea todas las imágenes.</p><pre><span class="k">npm i -g @openai/codex</span>
+<span class="k">codex login</span></pre></div>
+<div class="card"><h3>Kling CLI</h3><p>Con una suscripción de Kling. Crea los clips y gasta créditos de la suscripción.</p><pre><span class="k">npm i -g @klingai/cli-global</span>
+<span class="k">kling login</span>
+<span class="k">kling who_am_i</span></pre></div>
+<div class="card"><h3>git, Python 3 + Pillow</h3><p>git descarga el kit; las herramientas usan Pillow. En Ubuntu/Debian:</p><pre><span class="k">sudo apt install git python3-pil</span></pre><p>En Mac:</p><pre><span class="k">brew install git && pip3 install pillow</span></pre></div>
+<div class="card"><h3>ffmpeg</h3><p>Para cortar, doblar y montar. En Ubuntu: <code>sudo apt install ffmpeg</code>; en Mac: <code>brew install ffmpeg</code>.</p><pre><span class="k">ffmpeg -version</span></pre></div>
+<div class="card"><h3>conda + chatterbox</h3><p>La voz se ejecuta en tu computadora. conda guarda el programa de voz en una caja separada (un «entorno») para que no entre en conflicto con el resto. Instala <a href="https://docs.conda.io/en/latest/miniconda.html" rel="noopener" target="_blank">Miniconda</a> (gratis), <b>cierra y vuelve a abrir la terminal</b> y ejecuta los dos comandos de abajo (probado con Python 3.11). Si conda te pide aceptar los términos de los canales, acéptalos y repite el comando. Funciona sin tarjeta gráfica, solo que más lento.</p><pre><span class="k">conda create -n chatterbox python=3.11 -y</span>
+<span class="k">conda run -n chatterbox pip install chatterbox-tts faster-whisper</span></pre></div>
+</div>
+<div class="radar"><b>Atajo:</b> abre Claude Code en la carpeta del kit y pide «comprueba si python3, ffmpeg, codex, kling y conda chatterbox están instalados y dime qué falta». Para que el nombre en pantalla se vea como en los ejemplos, coloca la fuente gratuita Montserrat Black en <code>~/.local/share/fonts/Montserrat-Black.ttf</code>; si no está, el kit usa otra fuente.</div>
+</div></section>
+<section id="guia"><div class="wrap">
+<span class="chip">Guía de uso · paso a paso</span>
+<h2>De cero al <span class="amb">episodio 1</span></h2>
+<div class="step"><div class="b">1</div><div>
+<h3>Descarga el kit y crea la serie</h3>
+<p>Copia la carpeta modelo con el nombre de tu serie y abre Claude Code dentro de ella.</p>
+<pre><span class="k">git clone https://github.com/inematds/microdrama-diario</span>
+<span class="k">cd microdrama-diario</span>
+<span class="k">cp -r serie-modelo minha-serie && cd minha-serie && claude</span></pre>
+</div></div>
+<div class="step"><div class="b">2</div><div>
+<h3>Arma la serie con P1 a P4</h3>
+<p>Los prompts están en la carpeta <code>prompts/</code> de la raíz del kit (un nivel por encima de tu serie: <code>../prompts/</code>). Abre cada archivo, copia el texto y pégalo en Claude Code, de uno en uno, esperando a que termine. P1: tu idea en una línea, hasta 5 preguntas, <code>briefing.md</code>. P2: temporada de 5 episodios y guion del primero. P3: revisión con las 5 reglas. P4: aspecto visual y fichas.</p>
+</div></div>
+<div class="step"><div class="b">3</div><div>
+<h3>Dibuja las fichas</h3>
+<pre><span class="k">python3 ferramentas/figuras.py</span>   <span class="c"># Codex dibuja cada personaje, lugar y objeto → fichas/</span></pre>
+</div></div>
+<div class="step"><div class="b">4</div><div>
+<h3>Graba las voces</h3>
+<p>Crea la carpeta de voces y el cuaderno de la serie. Graba unos 10 s de voz limpia de cada personaje que habla (puedes hacerlo con el celular), copia el archivo a la carpeta de la serie y conviértelo, sustituyendo <code>lucia</code> por el nombre de cada personaje. Luego completa la tabla <b>Voces</b> de <code>notas-da-serie.md</code>.</p>
+<pre><span class="k">mkdir -p vozes && cp modelos/notas-da-serie.modelo.md notas-da-serie.md</span>
+<span class="k">ffmpeg -i lucia.m4a -ar 24000 -ac 1 vozes/lucia.wav</span>   <span class="c"># una por personaje</span></pre>
+</div></div>
+<div class="step"><div class="b">5</div><div>
+<h3>Pide el episodio</h3>
+<p>En Claude Code, escribe <code>faz o episódio um</code> («haz el episodio uno»). La skill escribe el guion, lo revisa, genera el storyboard y se detiene (Pausa 1) para que lo abras en el navegador en <code>storyboard/ep01/quadro.html</code> y lo revises con <code>checklists/storyboard.md</code>. Por debajo, ejecuta:</p>
+<pre><span class="k">python3 ferramentas/figuras.py --cenas prompts/ep01-cenas.md</span>
+<span class="k">python3 ferramentas/episodio.py quadro 01</span></pre>
+</div></div>
+<div class="step"><div class="b">6</div><div>
+<h3>Revisa el precio y aprueba (Pausa 2)</h3>
+<p>La skill muestra el precio y espera tu visto bueno en el chat. Solo después genera los clips.</p>
+<pre><span class="k">python3 ferramentas/episodio.py plano 01</span>
+<span class="k">python3 ferramentas/kling.py video/ep01/plano.json --seco</span>      <span class="c"># solo muestra clips, segundos y créditos</span>
+<span class="k">python3 ferramentas/kling.py video/ep01/plano.json --aprovado=<span class="s">"ok, se pueden generar las 11 escenas"</span></span>   <span class="c"># la skill lo ejecuta; solo respondes OK en el chat</span></pre>
+</div></div>
+<div class="step"><div class="b">7</div><div>
+<h3>Dobla y monta</h3>
+<pre><span class="k">python3 ferramentas/episodio.py dublar 01</span>
+<span class="k">python3 ferramentas/episodio.py montar 01</span>   <span class="c"># → video/ep01/ep01-final.mp4</span></pre>
+</div></div>
+<div class="step"><div class="b">8</div><div>
+<h3>Revisa y publica</h3>
+<p>Sigue <code>checklists/antes-de-postar.md</code>: mira el episodio con sonido, numéralo, añádelo a una lista de reproducción y activa la <b>etiqueta de IA</b> (TikTok «Contenido generado por IA», YouTube «contenido alterado o sintético»). Mañana: <code>faz o episódio dois</code>.</p>
+</div></div>
+</div></section>
+<section id="exemplos"><div class="wrap">
+<span class="chip">Ejemplos</span>
+<h2>Qué viene <span class="amb">en el repositorio</span></h2>
+<table class="n">
+<tr><th>Carpeta</th><th>Qué contiene</th></tr>
+<tr><td><code>exemplos/a-herdeira-da-padaria/</code></td><td>briefing, temporada, guion con la tabla de las 5 reglas, fichas, storyboard, prompts de escena y el cuaderno de la serie</td></tr>
+<tr><td><code>exemplos/o-entregador-e-o-dono/</code></td><td>lo mismo para la segunda serie</td></tr>
+</table>
+<p class="mut" style="margin-top:14px;font-size:.92rem">Los clips y las voces de los ejemplos no están en el repositorio (ocupan mucho y las voces son de quienes las grabaron): los episodios listos están en esta página, y tú grabas tus propias voces.</p>
+</div></section>
+<section id="roadmap"><div class="wrap">
+<span class="chip">Hoja de ruta</span>
+<h2>Próximos pasos</h2>
+<div class="phase"><div class="tag">Hoy</div><div class="d"><strong>Serie con Claude Code, Codex y Kling</strong><span>Prompts P1–P7, skill del episodio, doblaje sincronizado con los labios, montaje con nombre, subtítulo y final congelado, 2 ejemplos.</span></div></div>
+<div class="phase"><div class="tag">Próximo</div><div class="d"><strong>Otro generador de video</strong><span>Probar la misma serie con un generador gratis para comparar calidad y costo.</span></div></div>
+<div class="phase"><div class="tag">Después</div><div class="d"><strong>Música y efectos</strong><span>Música y efectos de sonido por escena, hechos a mano por ahora.</span></div></div>
+</div></section>
+</div>
+<footer>
+<div class="wrap">
+<div class="pill">Claude Code</div><div class="pill">Codex</div><div class="pill">Kling</div><div class="pill">Chatterbox</div><div class="pill">MIT</div>
+<p style="margin-top:18px">microdrama-diario — micronovela diaria ·
+      <a href="https://github.com/inematds/microdrama-diario">inematds/microdrama-diario</a> ·
+      <a href="https://inema.club">INEMA.CLUB</a></p>
+</div>
+</footer>
+<script>
+  (function(){
+    var KEY='microdrama-diario-theme';
+    var b=document.body, t=document.getElementById('themeToggle');
+    try{ if(localStorage.getItem(KEY)==='light'){ b.classList.add('light'); t.textContent='☀️'; } }catch(e){}
+    t.addEventListener('click',function(){
+      var light=b.classList.toggle('light');
+      t.textContent=light?'☀️':'🌙';
+      try{ localStorage.setItem(KEY, light?'light':'dark'); }catch(e){}
+    });
+  })();
+</script>
+</body>
+</html>

@@ -6,7 +6,7 @@
 
 ## O que é
 
-Você quer publicar novela curta todo dia, mas não tem atores, câmera nem tempo para filmar. O **microdrama-diario** é um kit grátis para o Claude Code (o assistente de programação da Anthropic que trabalha numa pasta do seu computador): você descreve a série em uma linha e ele escreve os episódios conferidos com 5 regras de história. O Codex (o assistente do ChatGPT que também desenha) faz o storyboard, a página com um quadro de cada cena, e o Kling (um gerador de vídeo por IA) anima os quadros, só depois do seu OK no preço. As falas saem em português, com a voz de cada personagem no tempo da boca. Você precisa das assinaturas do Claude, do ChatGPT e do Kling, e de alguém que saiba abrir o terminal do computador.
+Você quer publicar novela curta todo dia, mas não tem atores, câmera nem tempo para filmar. O **microdrama-diario** é um kit grátis para o Claude Code (o assistente de programação da Anthropic que trabalha numa pasta do seu computador): você descreve a série em uma linha e ele escreve os episódios conferidos com 5 regras de história. O Codex (o assistente do ChatGPT que também desenha) faz o storyboard, a página com um quadro de cada cena, e o Kling (um gerador de vídeo por IA) anima os quadros, só depois do seu OK no preço. As falas saem em português (ou no idioma que você escolher no briefing), com a voz de cada personagem no tempo da boca. Você precisa das assinaturas do Claude, do ChatGPT e do Kling, e de alguém que saiba abrir o terminal do computador.
 
 ## 📖 Guia de uso
 

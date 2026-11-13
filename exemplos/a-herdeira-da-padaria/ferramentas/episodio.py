@@ -76,6 +76,17 @@ def titulo_serie():
     return m[1].strip() if m else 'Minha Série'
 
 
+IDIOMAS = {'portug': 'pt', 'ingl': 'en', 'english': 'en', 'espanh': 'es', 'españ': 'es', 'spanish': 'es',
+           'franc': 'fr', 'french': 'fr', 'italian': 'it', 'alem': 'de', 'german': 'de'}
+
+
+def lingua_falas():
+    """Linha "**Idioma das falas:**" do briefing.md -> código (pt, en, es, fr, it, de). Sem a linha: pt."""
+    m = re.search(r'\*\*Idioma das falas:\*\*\s*(.+)', (SERIE / 'briefing.md').read_text()) if (SERIE / 'briefing.md').exists() else None
+    texto = m[1].strip().lower() if m else ''
+    return next((cod for chave, cod in IDIOMAS.items() if chave in texto), 'pt')
+
+
 def tabela(secao):
     notas = SERIE / 'notas-da-serie.md'
     if not notas.exists():
@@ -188,6 +199,8 @@ def dublar(nn, so=None):
     mapa = vozes()
     dub = Path(__file__).parent / 'dublar_cena.py'
     env = os.environ.get('CHATTERBOX_ENV', 'chatterbox')
+    lingua = lingua_falas()
+    print(f'  idioma das falas: {lingua} (briefing.md)')
     falhas = []
     for c in cenas:
         if c['reserva'] or (so and c['id'] not in so):
@@ -207,7 +220,7 @@ def dublar(nn, so=None):
         if not ref.is_absolute():
             ref = SERIE / ref
         cmd = ['conda', 'run', '--no-capture-output', '-n', env, 'python3', str(dub), '--video', str(clipe),
-               '--texto', c['linha'], '--ref', str(ref), '--out', str(saida), '--workdir', str(pasta / '.dub' / c['chave'])]
+               '--texto', c['linha'], '--ref', str(ref), '--out', str(saida), '--workdir', str(pasta / '.dub' / c['chave']), '--lingua', lingua]
         r = subprocess.run(cmd, capture_output=True, text=True)
         (pasta / f'{c["chave"]}-dub.log').write_text(r.stdout + r.stderr)
         ultima = ([l for l in r.stdout.splitlines() if l.startswith(('ok', 'VERIFICAR'))] or ['FALHOU'])[-1]
@@ -216,7 +229,7 @@ def dublar(nn, so=None):
             falhas.append(c['chave'])
             continue
         palavras = pasta / f'{c["chave"]}-palavras.json'
-        subprocess.run(['conda', 'run', '-n', env, 'python3', str(Path(__file__).parent / 'palavras.py'), str(saida), str(palavras)],
+        subprocess.run(['conda', 'run', '-n', env, 'python3', str(Path(__file__).parent / 'palavras.py'), str(saida), str(palavras), lingua],
                        capture_output=True, text=True)
     print('Falharam: ' + (', '.join(falhas) if falhas else 'nenhuma'))
 

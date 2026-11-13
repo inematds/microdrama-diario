@@ -152,7 +152,7 @@
 <div>
 <span class="chip">microdrama-diario · kit grátis · Claude Code</span>
 <h1>Sua novela de 60 segundos, <span class="amb">um episódio por dia</span></h1>
-<p class="lead">Você quer postar novela curta todo dia, mas não tem elenco, câmera nem dias para filmar. E a IA sozinha troca o rosto do personagem, fala em inglês e gasta crédito à toa. Com a <strong>micronovela diária</strong>, você escreve a ideia em uma linha e sai um episódio vertical de 1 minuto, com falas em português.</p>
+<p class="lead">Novela curta vertical é o que mais prende no Reels, no TikTok e no Shorts. Você quer postar uma todo dia, mas não tem elenco, câmera nem dias para filmar. E a IA sozinha troca o rosto do personagem, fala em inglês e gasta crédito à toa. Com a <strong>micronovela diária</strong>, você escreve a ideia em uma linha e sai um episódio vertical de 1 minuto, com falas em português.</p>
 <div class="cta">
 <a class="btn" href="#episodios">Ver os episódios</a>
 <a class="btn ghost" href="https://github.com/inematds/microdrama-diario" rel="noopener" target="_blank">Ver no GitHub</a>
@@ -163,7 +163,7 @@
 </header>
 <section class="resumo" id="resumo"><div class="wrap">
 <span class="chip">Em resumo</span>
-<p>Você quer publicar novela curta todo dia, mas não tem atores, câmera nem tempo para filmar. O <strong>microdrama-diario</strong> é um kit grátis para o Claude Code (o assistente de programação da Anthropic que trabalha numa pasta do seu computador): você descreve a série em uma linha e ele escreve os episódios conferidos com 5 regras de história. O Codex (o assistente do ChatGPT que também desenha) faz o storyboard, a página com um quadro de cada cena, e o Kling (um gerador de vídeo por IA) anima os quadros, só depois do seu OK no preço. As falas saem em português, com a voz de cada personagem no tempo da boca. Você precisa das assinaturas do Claude, do ChatGPT e do Kling, e de alguém que saiba abrir o terminal do computador.</p>
+<p>Você quer publicar novela curta todo dia, mas não tem atores, câmera nem tempo para filmar. O <strong>microdrama-diario</strong> é um kit grátis para o Claude Code (o assistente de programação da Anthropic que trabalha numa pasta do seu computador): você descreve a série em uma linha e ele escreve os episódios conferidos com 5 regras de história. O Codex (o assistente do ChatGPT que também desenha) faz o storyboard, a página com um quadro de cada cena, e o Kling (um gerador de vídeo por IA) anima os quadros, só depois do seu OK no preço. As falas saem em português (ou no idioma que você escolher no briefing), com a voz de cada personagem no tempo da boca. Você precisa das assinaturas do Claude, do ChatGPT e do Kling, e de alguém que saiba abrir o terminal do computador.</p>
 <figure style="margin:22px 0 0;border-radius:16px;overflow:hidden;border:1px solid var(--line);box-shadow:0 30px 80px -30px #000"><img alt="Micronovela diária: ideia em uma linha, roteiro com 5 regras, fichas dos personagens, storyboard, vídeo no Kling, falas em português" loading="lazy" src="assets/banner-grade.jpg" style="width:100%;display:block"/></figure>
 </div></section>
 <section id="video"><div class="wrap">
@@ -275,13 +275,12 @@
 <div class="card"><h3>Kling CLI</h3><p>Com assinatura do Kling. Faz os clipes, gastando créditos da assinatura.</p><pre><span class="k">npm i -g @klingai/cli-global</span>
 <span class="k">kling login</span>
 <span class="k">kling who_am_i</span></pre></div>
-<div class="card"><h3>Python 3 + Pillow</h3><p>Para as ferramentas do kit. No Ubuntu/Debian use o pacote do sistema; no Mac, o pip.</p><pre><span class="k">sudo apt install python3-pil</span>   <span class="c"># Ubuntu/Debian</span>
-<span class="k">pip3 install pillow</span>            <span class="c"># Mac</span></pre></div>
+<div class="card"><h3>git, Python 3 + Pillow</h3><p>O git baixa o kit; o Pillow é usado pelas ferramentas. No Ubuntu/Debian:</p><pre><span class="k">sudo apt install git python3-pil</span></pre><p>No Mac:</p><pre><span class="k">brew install git && pip3 install pillow</span></pre></div>
 <div class="card"><h3>ffmpeg</h3><p>Para cortar, dublar e montar. No Ubuntu: <code>sudo apt install ffmpeg</code>; no Mac: <code>brew install ffmpeg</code>.</p><pre><span class="k">ffmpeg -version</span></pre></div>
-<div class="card"><h3>conda + chatterbox</h3><p>A voz roda no seu computador. O conda guarda o programa de voz numa caixa separada (um "ambiente"), para não brigar com o resto. Instale o <a href="https://docs.conda.io/en/latest/miniconda.html" rel="noopener" target="_blank">Miniconda</a> (grátis) e rode os dois comandos abaixo (testado com Python 3.11). Sem placa de vídeo funciona, só mais devagar.</p><pre><span class="k">conda create -n chatterbox python=3.11 -y</span>
+<div class="card"><h3>conda + chatterbox</h3><p>A voz roda no seu computador. O conda guarda o programa de voz numa caixa separada (um "ambiente"), para não brigar com o resto. Instale o <a href="https://docs.conda.io/en/latest/miniconda.html" rel="noopener" target="_blank">Miniconda</a> (grátis), <b>feche e abra o terminal de novo</b> e rode os dois comandos abaixo (testado com Python 3.11). Se o conda pedir para aceitar os termos dos canais, aceite e repita o comando. Sem placa de vídeo funciona, só mais devagar.</p><pre><span class="k">conda create -n chatterbox python=3.11 -y</span>
 <span class="k">conda run -n chatterbox pip install chatterbox-tts faster-whisper</span></pre></div>
 </div>
-<div class="radar"><b>Atalho:</b> abra o Claude Code na pasta do kit e peça "confira se python3, ffmpeg, codex, kling e o conda chatterbox estão instalados e me diga o que falta". Para o nome na tela sair igual ao dos exemplos, instale a fonte gratuita Montserrat Black; sem ela, o kit usa outra fonte.</div>
+<div class="radar"><b>Atalho:</b> abra o Claude Code na pasta do kit e peça "confira se python3, ffmpeg, codex, kling e o conda chatterbox estão instalados e me diga o que falta". Para o nome na tela sair igual ao dos exemplos, ponha a fonte gratuita Montserrat Black em <code>~/.local/share/fonts/Montserrat-Black.ttf</code>; sem ela, o kit usa outra fonte.</div>
 </div></section>
 <section id="guia"><div class="wrap">
 <span class="chip">Guia de uso · passo a passo</span>
@@ -309,7 +308,7 @@
 </div></div>
 <div class="step"><div class="b">5</div><div>
 <h3>Peça o episódio</h3>
-<p>No Claude Code, digite <code>faz o episódio um</code>. A skill escreve, confere, gera o storyboard e para sozinha (a Parada 1) para você olhar <code>storyboard/ep01/quadro.html</code> com <code>checklists/storyboard.md</code>. Por baixo, ela roda:</p>
+<p>No Claude Code, digite <code>faz o episódio um</code>. A skill escreve, confere, gera o storyboard e para sozinha (a Parada 1) para você abrir no navegador <code>storyboard/ep01/quadro.html</code> e conferir com <code>checklists/storyboard.md</code>. Por baixo, ela roda:</p>
 <pre><span class="k">python3 ferramentas/figuras.py --cenas prompts/ep01-cenas.md</span>
 <span class="k">python3 ferramentas/episodio.py quadro 01</span></pre>
 </div></div>
@@ -318,7 +317,7 @@
 <p>A skill mostra o preço e espera o seu OK no chat. Só depois ela gera os clipes.</p>
 <pre><span class="k">python3 ferramentas/episodio.py plano 01</span>
 <span class="k">python3 ferramentas/kling.py video/ep01/plano.json --seco</span>      <span class="c"># só mostra clipes, segundos e créditos</span>
-<span class="k">python3 ferramentas/kling.py video/ep01/plano.json --aprovado=<span class="s">"&lt;seu OK&gt;"</span></span></pre>
+<span class="k">python3 ferramentas/kling.py video/ep01/plano.json --aprovado=<span class="s">"ok, pode gerar as 11 cenas"</span></span>   <span class="c"># a skill roda; você só responde OK no chat</span></pre>
 </div></div>
 <div class="step"><div class="b">7</div><div>
 <h3>Dublar e montar</h3>

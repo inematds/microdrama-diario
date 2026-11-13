@@ -57,6 +57,7 @@ def main():
     ap.add_argument('--out', required=True)
     ap.add_argument('--tomadas', type=int, default=5)
     ap.add_argument('--workdir')
+    ap.add_argument('--lingua', default='pt', help='idioma da fala: pt, en, es, fr, it, de… (padrão pt)')
     a = ap.parse_args()
     video, wk = Path(a.video), Path(a.workdir or Path(a.out).with_suffix('.trab'))
     wk.mkdir(parents=True, exist_ok=True)
@@ -76,7 +77,7 @@ def main():
     modelo = ChatterboxMultilingualTTS.from_pretrained(device='cuda' if torch.cuda.is_available() else 'cpu')
     melhor = None
     for t in range(a.tomadas):
-        wav = modelo.generate(a.texto, language_id='pt', audio_prompt_path=a.ref,
+        wav = modelo.generate(a.texto, language_id=a.lingua, audio_prompt_path=a.ref,
                               exaggeration=0.55, cfg_weight=0.6, temperature=0.75)
         x = aparar(wav.squeeze().cpu().numpy())
         dur = len(x) / SR
